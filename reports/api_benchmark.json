@@ -1,0 +1,20 @@
+{
+    "dataset_size": 4000,
+    "batch_prediction": {
+        "orders": 4000,
+        "time_seconds": 0.3434,
+        "throughput_orders_per_second": 11647.99
+    },
+    "individual_prediction": {
+        "orders": 100,
+        "time_seconds": 20.7757,
+        "average_time_per_order_seconds": 0.2078
+    },
+    "consistency_test": {
+        "orders_tested": 20,
+        "maximum_absolute_difference": 2.220446049250313e-16,
+        "tolerance": 1e-09,
+        "passed": true
+    },
+    "high_risk_predictions": 1506
+}
