@@ -1,0 +1,13 @@
+query,expected,Section-based_top1,Section-based_hit1,Section-based_hit3,Fixed-size_top1,Fixed-size_hit1,Fixed-size_hit3,Keyword_top1,Keyword_hit1,Keyword_hit3
+How much compensation do I get if my order is 60 minutes late?,P01,P01,True,True,P01,True,True,P01,True,True
+How long does a refund take to reach my UPI account?,P02,P02,True,True,P02,True,True,P02,True,True
+My delivered order is missing an item. Can I get a replacement?,P03,P03,True,True,P03,True,True,P07,False,True
+My food arrived cold. Can I get a refund?,P04,P04,True,True,P04,True,True,P04,True,True
+Money was deducted but my order was never confirmed. What happens?,P05,P05,True,True,P05,True,True,P05,True,True
+Can I pay cash for an order worth 2500 INR?,P06,P06,True,True,P06,True,True,P01,False,True
+Can I cancel my order after the restaurant accepts it?,P07,P07,True,True,P07,True,True,P07,True,True
+Why is my promo code not working with wallet cashback?,P08,P08,True,True,P08,True,True,P08,True,True
+How can I change my registered mobile number?,P09,P09,True,True,P09,True,True,P09,True,True
+My app keeps crashing. What should I do?,P10,P10,True,True,P10,True,True,P10,True,True
+What benefits do I receive with Gold membership?,P11,P11,True,True,P11,True,True,P11,True,True
+How can I escalate a ticket that has been unresolved for 48 hours?,P12,P12,True,True,P12,True,True,P12,True,True
