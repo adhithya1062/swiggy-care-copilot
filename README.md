@@ -2,7 +2,7 @@
 
 An AI/ML-powered customer support copilot that predicts refund risk, classifies customer support tickets, retrieves relevant policies, and assists customers through a memory-enabled support agent.
 
-## Project Overview
+## Overview
 
 This project builds an integrated customer-care system using synthetic Swiggy order and support-ticket data.
 
@@ -14,7 +14,7 @@ The system combines:
 - An AI support agent with tools and conversation memory.
 - FastAPI endpoints for serving predictions and customer support functionality.
 
-## Project Structure
+## Repository layout
 
 ```text
 swiggy-care-copilot/
@@ -37,6 +37,75 @@ swiggy-care-copilot/
 │
 └── prompts/
 ```
+
+## Setup
+
+### Requirements
+
+- Python 3.13.18
+- Dependencies pinned in requirements.txt
+
+### Installation
+
+Clone the repository and install dependencies:
+
+    git clone https://github.com/adhithya1062/swiggy-care-copilot.git
+    cd swiggy-care-copilot
+    pip install -r requirements.txt
+
+## How to reproduce
+
+Run the following commands from the repository root.
+
+1. Generate synthetic datasets:
+
+    python src/generate_data.py
+
+2. Clean and prepare order data:
+
+    python src/data.py
+    python src/features.py
+
+3. Perform customer segmentation and refund-risk modelling:
+
+    python src/segments.py
+    python src/train.py
+
+4. Train the ticket classifier:
+
+    python src/text.py
+
+5. Initialize policy retrieval:
+
+    python src/rag.py
+
+6. Start the API:
+
+    uvicorn app:app --host 127.0.0.1 --port 8000
+
+Open /docs on the local server to explore the API.
+
+Previously generated datasets, trained models, policy chunks, evaluation reports and benchmark results are also included in the repository.
+
+The first execution of embedding-based components may require downloading the pretrained Sentence Transformer model.
+
+## Versions used
+
+| Component | Version |
+|---|---|
+| Python | 3.13.18 |
+| NumPy | 2.4.6 |
+| Pandas | 2.2.3 |
+| SciPy | 1.16.3 |
+| Scikit-learn | 1.6.1 |
+| XGBoost | 3.4.1 |
+| Sentence Transformers | 5.7.0 |
+| NLTK | 3.10.4 |
+| FastAPI | 0.168.1 |
+| Uvicorn | 0.58.0 |
+| Pydantic | 2.14.4 |
+| Joblib | 1.6.0 |
+| PyTorch | 2.14.1+cpu |
 
 ## Results Summary
 
