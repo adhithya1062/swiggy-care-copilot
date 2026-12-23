@@ -1,0 +1,18 @@
+{
+    "dataset_rows": 4000,
+    "training_rows": 3200,
+    "testing_rows": 800,
+    "number_of_features": 36,
+    "baseline_accuracy": 0.89375,
+    "baseline_model": "Logistic Regression",
+    "champion_model": "Random Forest",
+    "champion_cv_roc_auc": 0.7670976967031249,
+    "risk_threshold": 0.4,
+    "false_positive_cost_inr": 15,
+    "false_negative_cost_inr": 120,
+    "fairness_absolute_gaps": {
+        "risk_share_absolute_gap": 0.19100376268480868,
+        "recall_absolute_gap": 0.10199004975124382,
+        "precision_absolute_gap": 0.057452431289640615
+    }
+}

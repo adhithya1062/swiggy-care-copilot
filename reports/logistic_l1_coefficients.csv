@@ -1,0 +1,37 @@
+feature,coefficient
+order_hour,0.044185220497834986
+items_count,0.1535015570926026
+order_value_inr,-0.17391772795000762
+delivery_distance_km,0.0
+promised_eta_min,0.0
+actual_delivery_min,0.20116878860599907
+restaurant_rating,-0.4607781835912169
+customer_age,0.043657218660570395
+customer_tenure_days,-0.12029380995891056
+orders_last_90d,-0.17819011110173527
+avg_order_value_inr,0.09212116642142999
+is_high_value_order,-0.04689449204286204
+order_month,0.05593843782514004
+order_dayofweek,0.038462560045296565
+is_weekend,-0.12425846785419906
+delay_min,0.7118660459696202
+delay_ratio,0.29546591508395775
+value_per_item,0.03286268059830013
+membership_level_code,0.02728989288407691
+city_tier_Metro,0.01709867265872762
+city_tier_Tier-2,-0.011560198205603925
+cuisine_category_Biryani,-0.06716710727739444
+cuisine_category_Chinese,0.042900739672407
+cuisine_category_Desserts,-0.050239001811621636
+cuisine_category_Fast Food,0.026669213928334976
+cuisine_category_North Indian,0.0
+cuisine_category_South Indian,-0.0865159811157053
+payment_mode_Card,0.017509487871442592
+payment_mode_Cash on Delivery,0.007403414955393535
+payment_mode_UPI,-0.10533660088474586
+payment_mode_Wallet,0.0
+weather_Clear,0.00372860638162215
+weather_Rain,-0.08095827796056258
+segment_0,-0.16626115529756688
+segment_1,0.0
+segment_2,0.0
